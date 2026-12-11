@@ -572,10 +572,11 @@
     .awardpop.is-open{display:flex}
     .awardpop__box{position:relative;width:min(640px,94vw);max-height:90vh;display:flex;flex-direction:column;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);animation:awardpop-in .35s ease both}
     @keyframes awardpop-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+    .awardpop__scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
     .awardpop__img{display:block;width:100%;height:auto;background:#eef3fb}
     .awardpop__close{position:absolute;top:10px;right:10px;width:38px;height:38px;border:none;border-radius:50%;background:rgba(255,255,255,.92);color:#1b2a4a;font-size:1.35rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:background .15s}
     .awardpop__close:hover{background:#fff}
-    .awardpop__bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:#f5f7fb;border-top:1px solid #e3e9f3;font-size:.9rem}
+    .awardpop__bar{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;background:#f5f7fb;border-top:1px solid #e3e9f3;font-size:.9rem}
     .awardpop__hide{display:inline-flex;align-items:center;gap:7px;color:#45526b;cursor:pointer;user-select:none}
     .awardpop__hide input{width:16px;height:16px;cursor:pointer}
     .awardpop__dismiss{border:none;background:#1b2a4a;color:#fff;padding:8px 18px;border-radius:8px;font-size:.9rem;font-weight:600;cursor:pointer;transition:background .15s}
@@ -585,7 +586,9 @@
   <div class="awardpop" id="awardPop" role="dialog" aria-modal="true" aria-label="수상 소식 안내">
     <div class="awardpop__box">
       <button type="button" class="awardpop__close" id="awardPopClose" aria-label="팝업 닫기">&times;</button>
-      <img class="awardpop__img" src="assets/images/site/award-2026.png?v=1" alt="제63회 무역의 날 백만불 수출의 탑 수상 — 한국탄산화학(주)">
+      <div class="awardpop__scroll">
+        <img class="awardpop__img" src="assets/images/site/award-2026.png?v=1" alt="제63회 무역의 날 백만불 수출의 탑 수상 — 한국탄산화학(주)">
+      </div>
       <div class="awardpop__bar">
         <label class="awardpop__hide"><input type="checkbox" id="awardPopHide"> 오늘 하루 보지 않기</label>
         <button type="button" class="awardpop__dismiss" id="awardPopDismiss">닫기</button>
