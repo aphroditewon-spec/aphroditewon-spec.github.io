@@ -250,6 +250,17 @@
     </section>
 
     <!-- ===== 03 연혁 ===== -->
+    <style>
+      /* 2026 수상 카드(금색 강조) — 연혁 8칸 확장 */
+      @media (min-width: 993px){ #history .hist2 { grid-template-columns: repeat(8, minmax(0,1fr)); } }
+      #history .hist2__item--award.hist2__item--card::before { background: linear-gradient(180deg,#fdf9ef,#f6ead0); box-shadow: inset 0 0 0 1.5px #e4c577; }
+      #history .hist2__item--award .hist2__year { display:inline-block; color:#fff; background:linear-gradient(135deg,#caa44d,#a97f2b); padding:.08em .85em; border-radius:999px; box-shadow:0 3px 9px rgba(169,127,43,.33); letter-spacing:.03em; }
+      #history .hist2__date { margin:.2em 0 0; font-size:.82rem; font-weight:700; color:#8a7230; text-align:center; }
+      #history .hist2__item--award .hist2__desc { margin-top:var(--space-3); padding-top:var(--space-3); border-top:1px solid #e7d7a6; }
+      #history .hist2__item--award .hist2__title::after { background:#bc9638; }
+      #history .hist2__item--award:has(.hist2__ic:hover) .hist2__title { color:#9a7a2c; }
+      @media (max-width: 700px){ #history .hist2__date { text-align:left; } }
+    </style>
     <section class="section" id="history">
       <div class="container">
         <div class="hist2__head hist2__head--center">
@@ -307,6 +318,17 @@
             <div class="hist2__body">
               <div class="hist2__entry"><b class="hist2__title" data-i18n-html="auto.cp.65">드라이아이스 日産 150톤 <br>생산설비 구축</b><p class="hist2__desc" data-i18n-html="auto.cp.66">생산 능력을 <br>대폭 향상시켰습니다.</p></div>
               <div class="hist2__entry"><b class="hist2__title" data-i18n-html="auto.cp.67">CO₂ Recovery <br>설비 설치</b><p class="hist2__desc" data-i18n="auto.cp.68">친환경 경영과 자원순환 체계를 구축하였습니다.</p></div>
+            </div>
+          </li>
+          <li class="hist2__item hist2__item--card hist2__item--award">
+            <b class="hist2__year">2026</b>
+            <div class="hist2__rail"><span class="hist2__ic hist2__ic--img" aria-hidden="true"><img src="assets/images/site/history/icon-2026.png?v=1" alt="" loading="lazy"></span></div>
+            <div class="hist2__body">
+              <div class="hist2__entry">
+                <b class="hist2__title" data-i18n-html="company.history.y2026title">제63회 무역의 날 <br>백만불 수출의 탑 수상</b>
+                <p class="hist2__date" data-i18n="company.history.y2026date">2026. 12. 04.</p>
+                <p class="hist2__desc" data-i18n="company.history.y2026desc">해외시장 확대와 수출 성과를 인정받아 글로벌 경쟁력을 입증하였습니다.</p>
+              </div>
             </div>
           </li>
         </ol>
@@ -490,7 +512,7 @@
     <span class="scroll-fab__text">SCROLL</span>
   </a>
 
-  <script src="assets/i18n/translations.js?v=20260920n"></script>
+  <script src="assets/i18n/translations.js?v=20260920o"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/main.js?v=20260920x"></script>
   <!-- OVERVIEW 사업정보 아코디언 (모바일: 제목만 표시, ＋클릭 시 상세 펼침) -->
