@@ -167,53 +167,11 @@
           </ul>
         </div>
 
-        <!-- 수상내역 밴드 -->
+        <!-- 수상내역 밴드(이미지) -->
         <style>
-          .awardsband{display:flex;align-items:stretch;gap:0;margin-top:var(--space-6);background:linear-gradient(135deg,#e9f1fb,#f4f9fe);border:1px solid #dceaf5;border-radius:20px;padding:18px 28px;box-shadow:0 10px 26px rgba(27,65,149,.08)}
-          .awardsband__label{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding-right:28px}
-          .awardsband__trophy{height:56px;width:auto;flex:none}
-          .awardsband__labeltx b{display:block;color:#1b2a4a;font-size:1.4rem;font-weight:800;line-height:1.1}
-          .awardsband__labeltx span{display:block;color:#9aa6b8;font-size:.7rem;font-weight:700;letter-spacing:.3em;margin-top:3px}
-          .awardsband__main{flex:1 1 auto;display:flex;align-items:center;justify-content:center;gap:16px;padding:0 28px;border-left:1px solid #d6e2f1;border-right:1px solid #d6e2f1}
-          .awardsband__tower{height:100px;width:auto;flex:none}
-          .awardsband__emblemwrap{display:flex;align-items:center;justify-content:center;gap:10px}
-          .awardsband__laurel{height:84px;width:auto;flex:none}
-          .awardsband__laurel--l{transform:scaleX(-1)}
-          .awardsband__titles{text-align:center}
-          .awardsband__sub{margin:0;color:#2a3c5e;font-size:1.05rem;font-weight:700}
-          .awardsband__title{margin:3px 0 0;font-size:1.65rem;font-weight:800;letter-spacing:-.01em;word-break:keep-all;color:#c6952f;background:linear-gradient(180deg,#f2dc8a 0%,#d2a23a 52%,#a87a24 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-          .awardsband__date{display:inline-block;margin-top:9px;border:1px solid #c3d2e6;border-radius:999px;padding:3px 16px;font-size:.84rem;font-weight:700;color:#5a6b86}
-          .awardsband__desc{flex:0 0 auto;align-self:center;max-width:290px;margin:0;padding-left:28px;color:#45526b;font-size:.97rem;line-height:1.6;word-break:keep-all}
-          @media (max-width:900px){
-            .awardsband{flex-direction:column;gap:16px;padding:20px}
-            .awardsband__label{justify-content:center;padding:0 0 16px;border-bottom:1px solid #d6e2f1;width:100%}
-            .awardsband__main{padding:0 0 16px;border:0;border-bottom:1px solid #d6e2f1;width:100%;flex-direction:column;gap:14px}
-            .awardsband__desc{max-width:none;padding:0;text-align:center}
-          }
-          @media (max-width:500px){ .awardsband__title{font-size:1.3rem} .awardsband__tower{height:82px} .awardsband__laurel{height:64px} .awardsband__emblemwrap{gap:6px} }
+          .awardsband-img{display:block;width:100%;height:auto;margin-top:var(--space-6)}
         </style>
-        <div class="awardsband" aria-label="수상내역">
-          <div class="awardsband__label">
-            <img class="awardsband__trophy" src="assets/images/site/awards/trophy-cup.png?v=1" alt="" aria-hidden="true" loading="lazy">
-            <div class="awardsband__labeltx">
-              <b data-i18n="quality.awards.label">수상내역</b>
-              <span>AWARDS</span>
-            </div>
-          </div>
-          <div class="awardsband__main">
-            <img class="awardsband__tower" src="assets/images/site/awards/tower.png?v=1" alt="제63회 무역의 날 백만불 수출의 탑 기념상" loading="lazy">
-            <div class="awardsband__emblemwrap">
-              <img class="awardsband__laurel awardsband__laurel--l" src="assets/images/site/awards/laurel-right.png?v=1" alt="" aria-hidden="true" loading="lazy">
-              <div class="awardsband__titles">
-                <p class="awardsband__sub" data-i18n="quality.awards.sub">제63회 무역의 날</p>
-                <p class="awardsband__title" data-i18n="quality.awards.title">백만불 수출의 탑 수상</p>
-                <span class="awardsband__date" data-i18n="quality.awards.date">2026. 12. 04.</span>
-              </div>
-              <img class="awardsband__laurel awardsband__laurel--r" src="assets/images/site/awards/laurel-right.png?v=1" alt="" aria-hidden="true" loading="lazy">
-            </div>
-          </div>
-          <p class="awardsband__desc" data-i18n="quality.awards.desc">해외시장 확대와 수출 성과를 인정받아 글로벌 경쟁력을 입증하였습니다.</p>
-        </div>
+        <img class="awardsband-img" src="assets/images/site/awards/awards-band.png?v=1" alt="수상내역 — 제63회 무역의 날 백만불 수출의 탑 수상 (2026. 12. 04.) · 해외시장 확대와 수출 성과를 인정받아 글로벌 경쟁력을 입증하였습니다." loading="lazy">
       </div>
     </section>
 
